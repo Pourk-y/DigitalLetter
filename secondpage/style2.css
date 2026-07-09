@@ -1,0 +1,124 @@
+body {
+    background: url("../image/duckling.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Lolita One", cursive;
+    font-weight: 600;
+    font-style: normal;
+}
+.main-shape {
+    padding: 20px;
+}
+.main-shape {
+     position: relative;
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    width: min(60vw, 400px);
+    height: min(60vw, 400px);
+    max-width: 400px;
+    max-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: 0px 9px 20px rgba(136, 123, 9, 0.849);
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 10px;
+}
+
+.us{
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    width: 300px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.main-text {
+    position: absolute;
+    top: 52%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    font-size: clamp(2.5rem, 2vw, 5.5rem);
+    min-width: 300px;
+    max-width: 500px;
+    max-height: 100px;
+    text-shadow: 1px 2px 0px rgba(0, 0, 0, 0.849);
+    text-align: center;
+    color: #f30999;
+    font-size: 20px;
+}
+
+.sub-text {
+    position: absolute;
+    top: 63%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    font-size: clamp(1.5rem, 2vw, 3.5rem);
+    min-width: 200px;
+    max-width: 600px;
+    max-height: 100px;
+    text-align: center;
+    color: #803f0b;
+    font-size: 12px;
+    font-weight: 300;
+}
+.back-homepage {
+    position: absolute;
+    width: 200px;
+    box-shadow:0 3px 4px rgba(32, 30, 6, 0.849);
+    background:rgba(233, 210, 5, 0.849);
+    border-radius: 20px;
+    top: 80%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    font-size: clamp(1.5rem, 2vw, 3.5rem);
+    min-width: 90px;
+    max-width: 200px;
+    max-height: 20px;
+    text-align: center;
+    color: #0c0c05d8;
+    font-size: 13px;
+}
+
+.back-homepage:hover {
+    background:rgba(233, 210, 5, 0.849);
+    color: #ffffff;
+    box-shadow:0 3px 4px rgba(32, 30, 6, 0.849);
+    transform: translateX(-50%) translateY(-50%) scale(1.1);
+}
+
+.back-homepage:active {
+    background:rgba(233, 210, 5, 0.849);
+    color: #ffffff;
+    box-shadow:0 3px 4px rgba(32, 30, 6, 0.849);
+    transform: translateX(-50%) translateY(-50%) scale(1.1);
+}
+
+.back-homepage:focus {
+    background:rgba(233, 210, 5, 0.849);
+    color: #ffffff;
+    box-shadow:0 3px 4px rgba(32, 30, 6, 0.849);
+    transform: translateX(-50%) translateY(-50%) scale(1.1);
+}
+
+.back-homepage:visited {
+    background:rgba(233, 210, 5, 0.849);
+    color: #34044b;
+    box-shadow:0 3px 4px rgba(32, 30, 6, 0.849);
+    transform: translateX(-50%) translateY(-50%) scale(1.1);
+}

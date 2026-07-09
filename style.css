@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Lolita+One&display=swap');
+body {
+    background: url("./image/duckling.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Lolita One", cursive;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.shape-demo {
+    padding: 20px;
+}
+
+.shape {
+    position: relative;
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    width: min(60vw, 400px);
+    height: min(60vw, 400px);
+    max-width: 400px;
+    max-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: 0px 9px 20px rgba(136, 123, 9, 0.849);
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 10px;
+}
+
+.shape-gif {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    width: 300px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.main-text {
+    position: absolute;
+    top: 48%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    font-size: clamp(1.5rem, 2vw, 3.5rem);
+    min-width: 200px;
+    max-width: 400px;
+    max-height: 100px;
+    text-align: center;
+    color: #dacc08;
+}   
+.sub-text {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    font-size: clamp(0.8rem, 1vw, 1.5rem);
+    min-width: 300px;
+    max-width: 400px;
+    max-height: 100px;
+    text-align: center;
+    color: #a06332;
+    border: none;
+}
+
+
+.yes-shape {
+    position: absolute;
+    width: min(30vw, 120px);
+    height: min(30vw, 70px);
+    max-width: 120px;
+    max-height: 70px;
+    left: 25px;
+    bottom: 15px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    background: #fcd708;
+    box-shadow: 4px 6px 17px #998203;    
+    border-radius: 30px;
+    font-family: "Lolita One", cursive;
+    font-size: 16px;
+    font-weight: 600;
+    color: #302b05;
+    appearance: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 0;
+}
+/* animation for the yes button when hovered and clicked*/
+.yes-shape:hover {
+    transition: all 0.2s ease-in-out;
+    transform: scale(1.1);
+    box-shadow: 4px 6px 12px rgb(245, 180, 0);
+}
+.yes-shape:active {
+    transition: all 0.01s ease-in-out;
+    transform: scale(0.9);
+    box-shadow: 0px 2px 12px rgb(231, 179, 6);
+}
+/*-------------------------------------------------------*/
+.no-shape {
+    position: absolute;
+    width: min(30vw, 120px);
+    height: min(30vw, 70px);
+    max-width: 70px;
+    max-height: 40px;
+    right: 50px;
+    bottom: 30px;
+    background: #fdfdfd;
+    border-radius: 30px;
+    font-family: "Lolita One", cursive;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fcd708;
+    appearance: none;
+    border: none;
+    outline: solid 1px #fcd708;
+    cursor: pointer;
+    padding: 0;
+}
+/*-------------------------------------------------------*/
+.no-shape:hover {
+    transition: all 0.2s ease-in-out;
+    transform: scale(1.1);
+    box-shadow: 0px 2px 12px rgb(247, 20, 107);
+}
+
+.no-shape:active {
+    transition: all 0.01s ease-in-out;
+    transform: scale(0.9);
+    box-shadow: 0px 2px 12px rgb(247, 20, 107);
+}
